@@ -29,6 +29,7 @@ Open the student and tutor decks in the same browser and tick *Follow student* i
 - **[`dist/notes.html`](dist/notes.html)** (also `tutor.html`): the tutor deck. Same cards and order as the student deck, with every answer and blank revealed, concise Thai bullet explanations, and the English recording script: the 5-video plan on the start card, an opening line and an "Understand it: the 80%" summary on each section card, and a **SAY** line on every concept card and core question. Each concept card also carries **tutor notes** in Thai (knowledge beyond the slide: short bullets, A → B chains, small text diagrams) and the Thai explanation, open.
 - **[`student.pdf`](student.pdf)**: the student handout (A4, 106 pages). Each concept gets one page with its cloze blanks left empty and numbered, followed by the quiz on that concept (no answers, two columns; a short quiz sits under its concept when it fits). At the back: the quiz answer key with Thai explanations (grouped by concept), the answers to every numbered blank, and each concept's Thai key points and explanation. Cross-references give real page numbers.
 - **Follow student**: open `student.html` and `tutor.html` in the same browser (two tabs or windows). With *Follow student* ticked, the tutor deck jumps to whatever card the student deck shows.
+- **Reset progress** (student deck bar): revealed blanks, answers and your place are kept in this browser only, so another browser or device starts empty; this button clears them all.
 
 ## Building
 
